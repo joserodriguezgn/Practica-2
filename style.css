@@ -1,0 +1,100 @@
+body {
+    background-color: #ffffff; 
+    color: #2c3e50;
+    margin: 0; 
+}
+
+header {
+    background: #08406a; 
+    color: white; 
+    text-align: center; 
+    padding: 15px; /* Espaciado interno */
+}
+
+main {
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 30px; /* Espaciado interno */
+    background-color: #ffffff; 
+    color: #2c3e50; 
+}
+
+footer {
+    background: #08406a; 
+    color: white; 
+    text-align: center; 
+    padding: 20px; /* Espaciado interno */
+}
+
+h1, h2, p {
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+
+/* Contenedor del header  */
+.grid-container-header {
+    display: grid; 
+    grid-template-columns: 15% 75%; /* Dos columnas*/
+}
+
+/* Contenedor que organiza los doctores */
+.grid-container-main {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+    gap: 25px; 
+}
+
+
+#logo img {
+    max-width: 100%; 
+    height: auto; 
+}
+
+
+#titulo h1 {
+   text-align: center;
+}
+
+/* Estilo general para la info de los doctores */
+.doctor-card {
+    border-radius: 20px;
+    background-color: #e6f0f8;
+    color: #08406a;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #cfe3f3;
+    display: flex;              /* Activa flexbox */
+    flex-direction: column;     /* Organizacion vertical */
+    
+}
+
+
+/* Contenedor de las imagenes de los doctores */
+.doctor-image {
+    display: flex; /* Activa flexbox */
+    justify-content: center; 
+}
+
+/* Imagen del doctor */
+.doctor-image img {
+    width: 120px; 
+    height: auto; 
+    margin-bottom: 10px; /* Espacio debajo de la imagen */
+}
+
+/* Estilo general del boton */
+button {
+    background-color: #08406a;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    margin-top: auto;   
+    align-self: center; 
+    cursor: pointer;
+}
+
+/* Efecto al pasar el mouse sobre el boton */
+button:hover {
+    background-color: #0b5a94; 
+}
